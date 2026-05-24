@@ -1,0 +1,3 @@
+Use MAMP for beginners
+
+Or use built-in PHP: brew install php (if Homebrew is installed)

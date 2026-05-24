@@ -1,0 +1,9 @@
+project/
+├── index.php
+├── config.php
+├── functions.php
+├── header.php
+├── footer.php
+└── includes/
+    ├── db.php
+    └── validation.php

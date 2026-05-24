@@ -1,0 +1,34 @@
+ash
+# Create a new project directory
+mkdir my-php-app
+cd my-php-app
+
+# Initialize composer
+composer init
+Follow the interactive prompts or create manually:
+
+composer.json:
+
+json
+{
+    "name": "myvendor/myapp",
+    "description": "A sample PHP application",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "monolog/monolog": "^2.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MyApp\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit tests",
+        "start": "php -S localhost:8000 -t public"
+    }
+}

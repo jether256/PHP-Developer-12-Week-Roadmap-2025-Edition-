@@ -1,0 +1,3 @@
+Download and install XAMPP (includes PHP, Apache, MySQL)
+
+Or install Laragon (lightweight and powerful)

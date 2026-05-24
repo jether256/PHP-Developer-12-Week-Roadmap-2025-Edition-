@@ -1,0 +1,19 @@
+Composer is PHP's dependency manager. It allows you to declare libraries your project depends on and manages them for you.
+
+Installation:
+
+Windows:
+
+Download and run Composer-Setup.exe
+
+Mac/Linux:
+
+bash
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php composer-setup.php
+php -r "unlink('composer-setup.php');"
+sudo mv composer.phar /usr/local/bin/composer
+Verify installation:
+
+bash
+composer --version

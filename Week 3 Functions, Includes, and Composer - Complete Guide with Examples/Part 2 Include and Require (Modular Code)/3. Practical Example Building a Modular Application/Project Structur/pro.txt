@@ -1,0 +1,19 @@
+blog-app/
+├── index.php
+├── config/
+│   └── app.php
+├── includes/
+│   ├── db.php
+│   ├── auth.php
+│   └── validation.php
+├── templates/
+│   ├── header.php
+│   ├── footer.php
+│   └── post.php
+├── posts/
+│   ├── create.php
+│   ├── edit.php
+│   └── delete.php
+└── assets/
+    ├── css/
+    └── js/

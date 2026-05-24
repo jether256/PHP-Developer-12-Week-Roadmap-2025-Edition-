@@ -1,0 +1,17 @@
+# Install all dependencies from composer.json
+composer install
+
+# Add a new package
+composer require monolog/monolog
+
+# Add a dev dependency
+composer require --dev phpunit/phpunit
+
+# Update all packages
+composer update
+
+# Update specific package
+composer update monolog/monolog
+
+# Remove a package
+composer remove monolog/monolog
